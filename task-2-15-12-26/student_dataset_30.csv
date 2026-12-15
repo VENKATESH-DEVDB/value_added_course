@@ -1,0 +1,31 @@
+﻿Student ID,Name,Department,Attendance (%),Internal Exam Mark (100),Assignment Mark (100),Study Hours (per day),Aptitude Score (100),Backlogs,Placement Status
+STU001,Aarav Kumar,CSE,92,86,90,3.5,88,0,Placed
+STU002,Diya Sharma,ECE,85,78,84,2.5,81,0,Placed
+STU003,Rohan Patel,IT,76,72,80,2.0,74,1,Not Placed
+STU004,Ananya Iyer,EEE,95,91,94,4.0,93,0,Placed
+STU005,Vikram Rao,MECH,68,65,73,1.5,,2,Not Placed
+STU006,Meera Nair,CSE,89,83,88,3.0,90,0,Placed
+STU007,Arjun Menon,CIVIL,81,75,79,2.0,77,1,Not Placed
+STU008,Ishita Gupta,IT,97,94,96,4.5,95,0,Placed
+STU009,Karthik S,ECE,73,69,75,1.5,70,1,Not Placed
+STU010,Sneha Reddy,CSE,88,80,86,3.0,84,0,Placed
+STU011,Aditya Verma,EEE,79,74,82,2.5,76,1,Not Placed
+STU012,Priya Das,IT,93,89,91,4.0,92,0,
+STU013,Nikhil Joshi,MECH,64,58,70,1.0,60,3,Not Placed
+STU014,Kavya Krishnan,CSE,86,82,87,3.0,85,0,Placed
+STU015,Rahul Shah,ECE,90,85,88,3.5,87,0,Placed
+STU016,Aditi Singh,CIVIL,71,67,76,1.5,68,2,Not Placed
+STU017,Sanjay Kumar,IT,84,79,83,2.5,80,0,Placed
+STU018,Pooja Bhat,EEE,82,77,81,2.0,79,1,Not Placed
+STU019,Manoj Kumar,MECH,75,70,78,2.0,72,1,Not Placed
+STU020,Nisha Thomas,CSE,98,96,97,5.0,98,0,Placed
+STU021,Harish V,ECE,87,81,85,3.0,83,0,Placed
+STU022,Lavanya M,IT,78,73,82,2.0,75,1,Not Placed
+STU023,Deepak Jain,CIVIL,66,61,69,1.0,64,2,Not Placed
+STU024,Sanjana Roy,CSE,91,88,92,3.5,91,0,Placed
+STU025,Pranav Kulkarni,EEE,83,76,84,2.5,78,0,Placed
+STU026,Ritika Bose,IT,88,84,89,3.0,86,0,Placed
+STU027,Gokul Raj,MECH,72,68,74,1.5,67,2,Not Placed
+STU028,Farah Khan,ECE,94,90,93,4.0,94,0,Placed
+STU029,Abhishek N,CSE,80,75,82,2.5,79,1,Not Placed
+STU030,Tanvi Desai,IT,89,86,90,3.5,89,0,Placed
